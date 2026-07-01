@@ -1,0 +1,350 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;700&display=swap');
+/* =============================GALERIA DE HEROIS====================== */
+body {
+    margin: 0;
+    background-color: var(--fundo);
+    color: #ffffff;
+}
+
+:root{
+--fundo:#0b0b0d; 
+--fundo-card:#1e1e24; 
+--laranja:#ff4500;
+--brilho:#ffcc00; 
+--red: #e21223;
+--bege: #ffffff;
+--escuro-total: #000000;
+--bordo: rgba(226, 18, 35, 0.25);
+--transition-speed: 0.4s;
+}
+
+.menu {
+    position: sticky;
+    top: 0;
+    background:var(--fundo);
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    z-index: 1000;
+}
+.link-menu {
+    font-family: 'Bangers', cursive;
+    color: var(--bege);
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 1.9rem;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+.link-menu:hover {
+    color:var(--brilho)
+}
+
+.vitrine {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 60px; 
+    padding: 60px;
+    max-width: 1200px;
+    margin: 0 auto; 
+}
+
+.card-heroi {
+    font-family: 'Roboto', sans-serif;
+    background: var(--fundo-card); 
+    border: 3px solid var(--laranja); 
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 360px; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.foto-heroi {
+    width: 100%;
+    height: 160px;
+    object-fit: cover; 
+    border-radius: 6px;
+    border: 2px solid var(--laranja);
+    transition: border-color 0.3s ease;
+}
+
+.titulo-heroi {
+    font-family: 'Bangers', cursive;
+    color:var(--laranja);
+    font-size: 2.3rem;
+    margin: 10px 0 0 0; 
+    letter-spacing: 2px;
+  }
+
+.desc-heroi {
+    color: #a0a0a5;
+    font-size: 1 rem;
+    line-height: 1.4;
+    margin: 5px 0 15px 0;
+ }
+
+.card-heroi:hover {
+    transform: translateY(-8px); 
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px rgba(255, 69, 0, 0.4);
+    cursor: pointer;
+}
+
+.card-heroi:hover .foto-heroi {
+    border-color:var(--brilho);
+}
+
+.btn-poder {
+    background:var(--red);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    font-family: 'Bangers', cursive;
+    font-size: 1.1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+.btn-poder:active {
+    transform: scale(0.95); 
+}
+/* ========================================= HOME ================================================= */
+
+.link-menu:hover, .link-menu.ativo {
+  color: var(--red);}
+
+.hero-deadpool {
+ display: flex;              
+  flex-direction: row;
+  justify-content: space-between; 
+  align-items: center;          
+  position: relative;          
+  min-height: 85vh;
+  padding: 60px 40px ;
+  text-align: center;
+  box-sizing: border-box;
+  background:var(--fundo); 
+ 
+   filter: drop-shadow(0px 10px 10px rgba(226, 18, 35, 0.5)); 
+  border: 3px solid green;
+ }
+.esquerdo{
+   border: 3px solid green;
+   width: 35%;
+   text-align: center;
+   height: 400px;
+   padding: 20px;
+}
+
+.hero-titulo {
+  font-family: 'Bangers', cursive;
+  font-size: 5.5rem;
+  color: var(--red);
+  margin: 0;
+  letter-spacing: 10px;
+  text-shadow: 4px 4px 0px var(--escuro-total);
+}
+
+.hero-subtitulo {
+  color: var(--text-main);
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 15px 0 30px 0;
+}
+
+.deadpool-front {
+  position: absolute;
+  bottom: 0;      
+  left: 50%;          
+  transform: translateX(-50%); 
+  height: 90%;       
+  max-height: 700px;
+  z-index: 1;         
+  filter: drop-shadow(0px 20px 10px rgba(226, 18, 35, 0.2)); 
+  border: 3px solid blue;
+   
+}
+.direito{
+  display: flex;
+  flex-direction: column;
+  border: 3px solid green;
+   width: 35%;
+   text-align: center;
+   height: 400px;
+   padding: 10px;
+   gap: 100px;
+   align-items: center;
+   margin-top: 0;
+}
+
+.bloco-balao {
+  display:flex;
+  flex-direction: column;
+  position: relative;
+  margin-bottom: 30px;
+  background: var(--bege);
+  color:var(--escuro-total);
+  padding: 18px 28px;
+  border-radius: 60px;
+  font-weight: bold;
+  width: 350px;
+  font-size: 1.15rem;
+  border: 4px solid var(--fundo);
+  box-shadow: 6px 6px 10px var(--laranja);
+  transform: rotate(-4deg);
+  transition: all 0.3s ease;
+}
+.btn-principal {
+  background: var(--red);
+  color: #ffffff;
+  font-family: 'Bangers', cursive;
+  font-size: 1.4rem;
+  padding: 12px 35px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px var(--bordo);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  width: 250px;
+ 
+}
+
+.secao-perfil {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+  gap: 60px;
+  align-items: center;
+  background: var(--red);
+  padding: 40px;
+  border-radius: 24px;
+}
+
+.perfil-moldura {
+  overflow: hidden;
+  border-radius: 16px;
+  border: 4px solid var(--red);
+  box-shadow: 0 0 30px var(--bordo);
+  cursor: pointer;
+  position: relative;
+ transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.perfil-foto {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+
+.perfil-moldura:hover .perfil-foto {
+  transform: scale(1.08) rotate(3deg); 
+  filter: brightness(1.15) contrast(1.05);
+}
+
+.perfil-moldura:hover {
+  border-color: var(--brilho);
+  box-shadow: 0 0 40px rgba(244, 180, 26, 0.4);
+}
+
+.perfil-texto h2 {
+  font-family: 'Bangers', cursive;
+  font-size: 2.8rem;
+  color: var(--red);
+  margin-top: 0;
+  letter-spacing: 2px;
+}
+
+.perfil-texto p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+
+.btn-principal:hover {
+  transform: translateY(-4px);
+  background-color: var(--brilho);
+}
+.btn-principal:active {
+  transform: translateY(1px) scale(0.95);
+}
+/* ++++++++++++++++++++++++ CHAT DO PERSONAGEM ++++++++++++++++++++++++++++++++++++ */
+footer{
+  text-align: center;
+}
+.container-chat {
+    max-width: 550px;
+    margin: 20px auto;
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+    background-color:var(--fundo);
+    border-radius: 11px;
+    border: 3px solid var(--red); 
+    overflow: hidden;
+    
+}
+.janela-mensagens {
+    flex: 1;
+    padding: 20px;
+    background-size: cover;
+    text-align: center;
+    margin: 0 auto;
+    
+}
+.mensagem {
+    max-width: 75%;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    border: 3px solid var(--red)
+}
+
+.mensagem.usuario {
+    background-color:var(--fundo-card);
+    color: var(--bege);
+    align-self: flex-end;
+}
+
+.formulario-envio {
+    display: flex;
+    padding: 15px;
+    background-color: var(--fundo-card);
+    gap: 10px;
+}
+
+.formulario-envio input {
+    flex: 1;
+    padding: 12px;
+    background-color: var(--fundo);
+    border: 1px solid var(--escuro-total);
+    border-radius: 8px;
+    color: white;
+    outline: none;
+}
+
+
+.formulario-envio button {
+    padding: 0 20px;
+    background-color:var(--red);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.formulario-envio button:hover {
+    background-color:var(--fundo);
+}
